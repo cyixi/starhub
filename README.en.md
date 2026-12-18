@@ -3,38 +3,15 @@
 [简体中文](README.md) | **English**
 
 [![Website](https://img.shields.io/badge/Website-diehao.ldjx7.qzz.io-1556e8?style=flat-square)](https://diehao.ldjx7.qzz.io)
-[![X](https://img.shields.io/badge/X-@ldjx__7-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ldjx_7)
 [![Release](https://img.shields.io/github/v/release/ldjx7/multi-agent-account-manager?style=flat-square&label=Release)](https://github.com/ldjx7/multi-agent-account-manager/releases)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20iOS-2ea44f?style=flat-square)](#download--installation)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square)](LICENSE)
 [![LINUX DO](https://img.shields.io/badge/Community-LINUX%20DO-0064e0?style=flat-square)](https://linux.do/)
 
-> **Website**: [https://diehao.ldjx7.qzz.io](https://diehao.ldjx7.qzz.io) | **X**: [@ldjx_7](https://x.com/ldjx_7) | **Telegram**: [Join Group](https://t.me/+MvesIGdQFGxiODk9) | **QQ Group**: **`1134249277`**
+> **Website**: [https://diehao.ldjx7.qzz.io](https://diehao.ldjx7.qzz.io)
 
 [Features](#supported-services--key-features) · [Usage Guide](#core-usage-guide) · [Computer Use & MCP](#10-built-in-brain--localremote-computer-use) · [Screenshots](#screenshots) · [Download](#download--installation) · [Development](#local-development)
 
-## Join the Community
-
-<p>
-  <img src="public/community-qr-2.jpg" alt="QQ Group 2 QR Code" width="180" />
-  <img src="public/community-wechat-qr-2.jpg" alt="WeChat Group 2 QR Code" width="180" />
-  <img src="public/community-qr.jpg" alt="QQ Group 1 QR Code" width="180" />
-  <img src="public/community-wechat-qr.jpg" alt="WeChat Group 1 QR Code" width="180" />
-</p>
-
-> Bug reports, feature requests, and multi-account workflows | QQ Group 2: **`1130656944`** · Group 1: **`1134249277`** | WeChat QR above | [Telegram](https://t.me/+MvesIGdQFGxiODk9) | [X (`@ldjx_7`)](https://x.com/ldjx_7)
-
-## Token Sponsor
-
-If StarHub saves you time, feel free to sponsor a few AI tokens ☕ (free & open source, completely optional!).
-
-<p>
-  <img src="public/sponsor-wechat.jpg" alt="WeChat Pay QR Code" width="180" />
-  <img src="public/sponsor-alipay.jpg" alt="Alipay QR Code" width="180" />
-  <img src="public/sponsor-binance.png" alt="Binance Pay QR Code" width="180" />
-</p>
-
----
 
 A cross-platform (macOS / Windows / Android / iOS) multi-account isolation, multi-agent group orchestration, and local/remote computer-use workbench built with Tauri 2. Installed app name: **星枢** (English UI supported).
 
