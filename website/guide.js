@@ -794,7 +794,6 @@ npx -y @playwright/mcp@latest`;
       copy: "复制",
       copied: "已复制",
       footer_sub: "Multi-Agent Account Manager",
-      footer_community: "交流群",
     },
     en: {
       skip: "Skip to content",
@@ -819,7 +818,6 @@ npx -y @playwright/mcp@latest`;
       copy: "Copy",
       copied: "Copied",
       footer_sub: "Multi-Agent Account Manager",
-      footer_community: "Community",
     },
   };
 

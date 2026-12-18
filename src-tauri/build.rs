@@ -112,7 +112,6 @@ const APP_COMMANDS: &[&str] = &[
   "reset_site_adapter_overrides",
   "check_for_updates",
   "download_and_install_update",
-  "get_community_qr",
   "get_special_thanks",
   "window_control",
   "open_external_url",

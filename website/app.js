@@ -133,7 +133,7 @@
       nav_guide: "教程",
       nav_security: "安全",
       nav_download: "下载",
-      nav_faq: "社群",
+      nav_faq: "常见问题",
       hero_badge: "Tauri 2 四端原生 · Apache-2.0 开源",
       hero_title_1: "多号隔离，群智协同",
       hero_title_2: "一窗掌控。",
@@ -145,7 +145,6 @@
       metric_platforms: "macOS · Win · 移动端",
       metric_tools: "本地 / 远程电脑操控",
       metric_crypto: "零知识端到端同步",
-      hero_social_group: "QQ / 微信交流群",
       hero_window_tag: "多 AI 协同群聊",
       float_1_title: "协议直连加速",
       float_1_desc: "轻量直连 · 可切 WebView",
@@ -234,8 +233,8 @@
         "Windows 首次安装弹出 SmartScreen 时点击「更多信息 → 仍要运行」（需 WebView2 运行时，Win11 自带）；iOS 可用 Sideloadly / SideStore / AltStore 自签并在「设置 → 通用 → VPN 与设备管理」信任证书。",
       copy: "复制",
       copied: "已复制",
-      faq_kicker: "常见问题与社群",
-      faq_title: "常见问题与交流群",
+      faq_kicker: "常见问题",
+      faq_title: "常见问题",
       faq_1_q: "星枢使用什么账号？收费吗？",
       faq_1_a:
         "星枢完全开源免费（Apache-2.0），你在星枢中登录自己的各平台 AI 服务账号或配置自有 API Key，订阅与额度由对应服务提供。",
@@ -249,18 +248,7 @@
       faq_4_a:
         "支持 Docker 一键运行 ghcr.io/ldjx7/diehao-sync-server:latest，或点击上方按钮一键部署到 Cloudflare Workers；也支持局域网扫码直传与 WebDAV。",
       faq_5_q: "遇到 Bug 或想许愿新平台怎么反馈？",
-      faq_5_a: "欢迎加入右侧交流群反馈，或在 GitHub Issues 提交版本号、系统信息与复现步骤。",
-      comm_title: "交流群",
-      comm_desc: "问题反馈 · 许愿新平台适配 · 交流多账号与智能体玩法",
-      comm_x_desc: "关注作者动态、版本预告与新功能分享",
-      comm_qq: "QQ 交流 1群",
-      comm_qq2: "QQ 交流 2群",
-      comm_wechat: "微信交流 1群",
-      comm_wechat2: "微信交流 2群",
-      comm_wechat_tip: "扫码加好友拉群",
-      comm_wechat2_tip: "扫码入微信2群",
-      comm_show_qr: "查看二维码",
-      comm_hide_qr: "收起二维码",
+      faq_5_a: "请在 GitHub Issues 提交版本号、系统信息与复现步骤，我们会跟进处理。",
       footer_sub: "Multi-Agent Account Manager",
       footer_releases: "发布记录",
       footer_issues: "问题反馈",
@@ -273,7 +261,7 @@
       nav_guide: "Guide",
       nav_security: "Security",
       nav_download: "Download",
-      nav_faq: "Community",
+      nav_faq: "FAQ",
       hero_badge: "Tauri 2 Native · Apache-2.0 Open Source",
       hero_title_1: "Isolated AI Accounts,",
       hero_title_2: "Orchestrated in One Window.",
@@ -285,7 +273,6 @@
       metric_platforms: "macOS · Win · Mobile",
       metric_tools: "Local / Remote Control",
       metric_crypto: "Zero-Knowledge Sync",
-      hero_social_group: "QQ / WeChat Groups",
       hero_window_tag: "Multi-AI Group Chat",
       float_1_title: "Direct Protocol Engine",
       float_1_desc: "Lightweight · Switchable WebView",
@@ -374,8 +361,8 @@
         "On Windows SmartScreen click More info → Run anyway (WebView2 runtime required, built into Win11). On iOS sideload via Sideloadly / SideStore / AltStore and trust the profile in Settings.",
       copy: "Copy",
       copied: "Copied",
-      faq_kicker: "FAQ & Community",
-      faq_title: "Questions & Community",
+      faq_kicker: "FAQ",
+      faq_title: "Frequently Asked Questions",
       faq_1_q: "What accounts does StarHub use? Is it free?",
       faq_1_a:
         "StarHub is 100% free and open source (Apache-2.0). Sign in with your own AI service accounts or API keys; quotas come from your providers.",
@@ -389,18 +376,7 @@
       faq_4_a:
         "Run ghcr.io/ldjx7/diehao-sync-server:latest via Docker or click Deploy CF Sync Worker above. LAN QR and WebDAV are also built in.",
       faq_5_q: "Where can I report bugs or request new platforms?",
-      faq_5_a: "Join the community groups on the right or open an issue on GitHub with your version, OS, and repro steps.",
-      comm_title: "Community",
-      comm_desc: "Feedback · Platform requests · Multi-agent workflows",
-      comm_x_desc: "Follow updates, release previews & tips",
-      comm_qq: "QQ Group 1",
-      comm_qq2: "QQ Group 2",
-      comm_wechat: "WeChat Group 1",
-      comm_wechat2: "WeChat Group 2",
-      comm_wechat_tip: "Scan to add & join",
-      comm_wechat2_tip: "Scan to join Group 2",
-      comm_show_qr: "Show QR",
-      comm_hide_qr: "Hide QR",
+      faq_5_a: "Please open an issue on GitHub with your version, OS, and repro steps, and we'll follow up.",
       footer_sub: "Multi-Agent Account Manager",
       footer_releases: "Releases",
       footer_issues: "Issues",
@@ -409,31 +385,8 @@
 
   let currentLang = "zh";
   let activeTab = "group";
-  let activeQr = null;
   let detectedOs = detectOs();
 
-  const QR_INFO = {
-    qq2: {
-      src: "./assets/community-qr-2.jpg",
-      zh: "QQ 交流 2群（1130656944）",
-      en: "QQ Group 2 (1130656944)",
-    },
-    wechat2: {
-      src: "./assets/community-wechat-qr-2.jpg",
-      zh: "微信交流 2群（扫码入群）",
-      en: "WeChat Group 2 (Scan to join)",
-    },
-    qq: {
-      src: "./assets/community-qr.jpg",
-      zh: "QQ 交流 1群（1134249277）",
-      en: "QQ Group 1 (1134249277)",
-    },
-    wechat: {
-      src: "./assets/community-wechat-qr.jpg",
-      zh: "微信交流 1群（扫码加好友拉群）",
-      en: "WeChat Group 1 (Scan to join)",
-    },
-  };
 
   function detectOs() {
     const ua = navigator.userAgent || "";
@@ -546,31 +499,6 @@
     }
   }
 
-  function syncQrDrawer() {
-    const drawer = document.getElementById("qr-drawer");
-    const titleEl = document.getElementById("qr-drawer-title");
-    const imgEl = document.getElementById("qr-drawer-img");
-    const dict = I18N[currentLang];
-
-    document.querySelectorAll("[data-qr-toggle]").forEach((btn) => {
-      const isOpen = activeQr === btn.dataset.qrToggle;
-      btn.classList.toggle("is-open", isOpen);
-      btn.setAttribute("aria-expanded", String(isOpen));
-      btn.textContent = isOpen ? dict.comm_hide_qr : dict.comm_show_qr;
-    });
-
-    if (!drawer || !titleEl || !imgEl) return;
-    if (!activeQr || !QR_INFO[activeQr]) {
-      drawer.hidden = true;
-      return;
-    }
-
-    const info = QR_INFO[activeQr];
-    titleEl.textContent = info[currentLang];
-    imgEl.src = info.src;
-    imgEl.alt = info[currentLang];
-    drawer.hidden = false;
-  }
 
   function applyLanguage(lang) {
     currentLang = lang === "en" ? "en" : "zh";
@@ -592,7 +520,6 @@
 
     updateOsRecommendation();
     renderShowcase(activeTab, false);
-    syncQrDrawer();
   }
 
   async function fetchLatestRelease() {
@@ -643,11 +570,10 @@
   }
 
   function setupCopyButtons() {
-    document.querySelectorAll("[data-copy-target], [data-copy-text]").forEach((btn) => {
+    document.querySelectorAll("[data-copy-target]").forEach((btn) => {
       btn.addEventListener("click", async () => {
         const targetId = btn.getAttribute("data-copy-target");
-        const directText = btn.getAttribute("data-copy-text");
-        const text = targetId ? document.getElementById(targetId)?.textContent?.trim() : directText;
+        const text = targetId ? document.getElementById(targetId)?.textContent?.trim() : null;
         if (!text) return;
 
         try {
@@ -690,19 +616,6 @@
         activeTab = tab;
         renderShowcase(tab, true);
       });
-    });
-
-    document.querySelectorAll("[data-qr-toggle]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const key = btn.dataset.qrToggle;
-        activeQr = activeQr === key ? null : key;
-        syncQrDrawer();
-      });
-    });
-
-    document.getElementById("qr-drawer-close")?.addEventListener("click", () => {
-      activeQr = null;
-      syncQrDrawer();
     });
 
     window.addEventListener("resize", positionShowcaseSlider);
